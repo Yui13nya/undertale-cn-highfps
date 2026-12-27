@@ -1,0 +1,22 @@
+# Never commit copyrighted game files, built data files, or downloaded tool binaries
+*.win
+*.win.tmp
+*.win.bak
+*.patch
+*.ogg
+*.exe
+*.dll
+*.zip
+*.7z
+*.rar
+*.log
+
+# Build & tool caches
+tools/
+work/
+dist/
+test_out/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
